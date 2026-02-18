@@ -1,12 +1,13 @@
 {
-  "isDnD": false,
-  "isCompatibility": false,
-  "parent": {
-    "name": "GMLMinAssert",
-    "path": "folders/Scripts/GMLMinAssert.yy",
+  "$GMScript":"v1",
+  "%Name":"MinAssert_SmallerThan",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"MinAssert_SmallerThan",
+  "parent":{
+    "name":"GMLMinAssert",
+    "path":"folders/Scripts/GMLMinAssert.yy",
   },
-  "resourceVersion": "1.0",
-  "name": "MinAssert_SmallerThan",
-  "tags": [],
-  "resourceType": "GMScript",
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
 }
