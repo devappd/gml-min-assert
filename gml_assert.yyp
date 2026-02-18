@@ -31,7 +31,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2022.6.0.23",
+    "IDEVersion":"2024.14.3.217",
   },
   "name":"gml_assert",
   "resources":[
@@ -41,6 +41,7 @@
     {"id":{"name":"SetupTutorial","path":"notes/SetupTutorial/SetupTutorial.yy",},},
     {"id":{"name":"GML_MIN_ASSERT","path":"objects/GML_MIN_ASSERT/GML_MIN_ASSERT.yy",},},
     {"id":{"name":"MinAssert_test_runner","path":"rooms/MinAssert_test_runner/MinAssert_test_runner.yy",},},
+    {"id":{"name":"RoomUI","path":"roomui/RoomUI/RoomUI.yy",},},
     {"id":{"name":"MinAssert_Equals","path":"scripts/MinAssert_Equals/MinAssert_Equals.yy",},},
     {"id":{"name":"MinAssert_False","path":"scripts/MinAssert_False/MinAssert_False.yy",},},
     {"id":{"name":"MinAssert_GreaterThan","path":"scripts/MinAssert_GreaterThan/MinAssert_GreaterThan.yy",},},

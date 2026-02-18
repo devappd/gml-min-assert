@@ -3,6 +3,7 @@
   "ResourceOrderSettings":[
     {"name":"font_default","order":1,"path":"fonts/font_default/font_default.yy",},
     {"name":"SetupTutorial","order":1,"path":"notes/SetupTutorial/SetupTutorial.yy",},
+    {"name":"RoomUI","order":1,"path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"MinAssert_False","order":3,"path":"scripts/MinAssert_False/MinAssert_False.yy",},
     {"name":"MinAssert_GreaterThan","order":5,"path":"scripts/MinAssert_GreaterThan/MinAssert_GreaterThan.yy",},
     {"name":"MinAssert_Negative","order":8,"path":"scripts/MinAssert_Negative/MinAssert_Negative.yy",},
